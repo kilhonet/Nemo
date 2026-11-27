@@ -26,7 +26,9 @@ Les notes sont **d'abord enregistrées sur ce PC** : vous pouvez donc utiliser N
 - **6 couleurs** — Par défaut · Jaune · Vert · Bleu · Violet · Rose. Dans la liste, chaque ligne prend la couleur de sa note : on les distingue d'un coup d'œil.
 - **Toujours au premier plan** — une note épinglée n'est jamais cachée derrière d'autres fenêtres.
 - **Recherche dans les notes** — la loupe de la fenêtre de liste cherche dans les titres et les corps.
+- **Rechercher dans une note** — appuyez sur **Ctrl+F** dans une note pour trouver du texte dans son corps au fil de la frappe, avec le numéro de l'occurrence et le nombre total.
 - **Votre propre ordre** — faites glisser les notes dans la liste pour les réordonner. L'ordre est repris sur vos autres PC connectés.
+- **Fenêtres aimantées** — quand vous déplacez ou redimensionnez une note ou la fenêtre de liste, elle s'accroche aux autres notes, à la fenêtre de liste et aux bords de l'écran : tout s'aligne proprement.
 - **Raccourci pour une nouvelle note** — appuyez sur **Ctrl+Shift+N** depuis n'importe quel programme pour ouvrir une nouvelle note. La touche peut être changée.
 - **Fonctionne sans serveur** — la connexion est facultative. Quand vous vous déconnectez, les notes de ce PC restent.
 - **Synchronisation entre PC et web** — une fois connecté, Nemo se synchronise avec le serveur 2 secondes après l'enregistrement, toutes les 10 minutes ou quand vous cliquez sur **Synchroniser**. Si la même note a été modifiée à deux endroits, aucune modification n'est perdue : les deux sont conservées, l'une en **copie en conflit**.
@@ -41,7 +43,7 @@ Les notes sont **d'abord enregistrées sur ce PC** : vous pouvez donc utiliser N
 | Programme d'installation | [Télécharger](https://down.kilho.net/nemo?lang=fr) |
 | Portable (ZIP) | [Télécharger](https://down.kilho.net/nemo?lang=fr&nosetup) |
 
-Une première installation avec le programme d'installation active **Lancer au démarrage**. Pour la version portable, décompressez le ZIP et lancez `Nemo.exe`. **Lancer au démarrage** n'est disponible que dans la version installée. La version portable garde vos notes dans le même dossier que le programme : déplacer le dossier déplace vos notes avec lui.
+L'installation avec le programme d'installation active **Lancer au démarrage**, et **Create a desktop shortcut** sur le premier écran d'installation (cochée par défaut) place une icône Nemo sur le bureau. Pour la version portable, décompressez le ZIP et lancez `Nemo.exe`. **Lancer au démarrage** n'est disponible que dans la version installée. La version portable garde vos notes dans le même dossier que le programme : déplacer le dossier déplace vos notes avec lui.
 
 ## Utilisation
 
@@ -63,7 +65,7 @@ Une première installation avec le programme d'installation active **Lancer au d
 | Loupe (barre de titre) | Rechercher dans les notes. Cherche dans les titres et les corps ; **ÉCHAP** la ferme |
 | Engrenage (barre de titre) | Paramètres |
 | ✕ (barre de titre) | Cache la fenêtre de liste dans la zone de notification. Nemo continue de tourner |
-| Liste des notes | Les nouvelles notes s'ajoutent en haut, et vous pouvez les faire glisser pour changer l'ordre. Chaque ligne est dans la couleur de sa note. **↑** et **↓** déplacent la sélection ; double-cliquez pour ouvrir la note. La barre de défilement n'apparaît que lorsque la souris est dessus ou pendant le défilement |
+| Liste des notes | Les nouvelles notes s'ajoutent en haut, et vous pouvez les faire glisser pour changer l'ordre. Chaque ligne est dans la couleur de sa note. **↑** et **↓** déplacent la sélection ; double-cliquez pour ouvrir la note. Survolez une ligne pour voir sa date de modification. La barre de défilement n'apparaît que lorsque la souris est dessus ou pendant le défilement |
 | Barre d'état, à gauche | **Notes : n** |
 | Barre d'état, à droite — icône de nuage | Connexion au serveur. Survolez-la pour voir **Enregistré sur ce PC uniquement** · **Connecté au serveur (compte)** · **Dernière synchro** ; cliquez pour ouvrir la page **Serveur** des Paramètres |
 
@@ -75,6 +77,7 @@ Une première installation avec le programme d'installation active **Lancer au d
 | Épingle | Active ou désactive **Toujours au premier plan**. Désactivée, elle apparaît barrée |
 | ✕ | Enregistrer et fermer |
 | Corps | Le texte de la note. **Tab** insère 4 espaces. La barre de défilement n'apparaît que lorsque la souris est dessus ou pendant le défilement |
+| Zone de recherche (**Ctrl+F**) | S'ouvre à la place de la barre de titre. Affiche dans la zone le numéro de l'occurrence et le total (ex. 1/3), avec à côté les boutons Précédent/Suivant et ✕ |
 | Bords | Faites-les glisser pour redimensionner |
 
 **Menu contextuel**
@@ -82,10 +85,10 @@ Une première installation avec le programme d'installation active **Lancer au d
 | Menu | Où | Rôle |
 |---|---|---|
 | **Nouvelle note** | Liste · Zone de notification | Ouvre une note vierge |
-| **Liste** | Zone de notification (quand la fenêtre de liste est cachée) | Réaffiche la fenêtre de liste |
+| **Afficher la liste** | Zone de notification (quand la fenêtre de liste est cachée) | Réaffiche la fenêtre de liste |
+| **Changer la couleur ▸** | Liste (sur une note) · Barre de titre de la note | Choisissez l'une des 6 couleurs. Enregistré aussitôt |
 | **Modifier** | Liste (sur une note) · Barre de titre de la note | Ouvre la note / la renomme |
 | **Supprimer** | Liste (sur une note) · Barre de titre de la note | Demande une fois, puis supprime |
-| **Couleur ▸** | Liste (sur une note) · Barre de titre de la note | Choisissez l'une des 6 couleurs. Enregistré aussitôt |
 | **Paramètres** | Liste · Zone de notification | Ouvre les Paramètres |
 | **Kilho.net** | Liste · Zone de notification | Page de présentation de Nemo |
 | **Quitter** | Liste · Zone de notification | Demande une fois, puis ferme Nemo. Les notes ouvertes reviennent au lancement suivant |
@@ -99,16 +102,22 @@ Même dans un autre programme, appuyez sur **Ctrl+Shift+N** et une nouvelle note
 Cliquez sur l'épingle de la note pour activer **Toujours au premier plan** ; les autres fenêtres ne la cacheront pas. Cliquez à nouveau pour désactiver. L'épingle est aussi restaurée au lancement suivant.
 
 **Quand vos notes sont enfouies sous d'autres fenêtres**
-Faites un clic gauche sur l'icône Nemo de la zone de notification pour ramener au premier plan toutes les notes ouvertes. La fenêtre de liste ne bouge pas. Si aucune note n'est ouverte, c'est la fenêtre de liste qui s'ouvre. Si vous avez besoin de la fenêtre de liste alors que des notes sont ouvertes, faites un clic droit sur l'icône et choisissez **Liste**.
+Faites un clic gauche sur l'icône Nemo de la zone de notification pour ramener au premier plan toutes les notes ouvertes. La fenêtre de liste ne bouge pas. Si aucune note n'est ouverte, c'est la fenêtre de liste qui s'ouvre. Si vous avez besoin de la fenêtre de liste alors que des notes sont ouvertes, double-cliquez sur l'icône, ou faites un clic droit dessus et choisissez **Afficher la liste**.
 
 **Quand vous voulez classer les notes par type**
-Choisissez un code couleur : jaune pour les tâches, bleu pour le travail, etc. Faites un clic droit sur la barre de titre d'une note ou sur une note de la liste → **Couleur ▸**, et la note comme sa ligne dans la liste changent aussitôt de couleur.
+Choisissez un code couleur : jaune pour les tâches, bleu pour le travail, etc. Faites un clic droit sur la barre de titre d'une note ou sur une note de la liste → **Changer la couleur ▸**, et la note comme sa ligne dans la liste changent aussitôt de couleur.
 
 **Quand vous voulez vos notes les plus utilisées en haut**
 Appuyez sur une note de la liste et faites-la glisser là où vous voulez. En la glissant au bord de la liste, celle-ci défile toute seule. Le nouvel ordre est enregistré aussitôt et, si vous êtes connecté, la liste de vos autres PC suit le même ordre. Les nouvelles notes s'ajoutent en haut.
 
+**Quand vous voulez aligner proprement vos notes**
+Faites glisser une note près d'une autre note ou de la fenêtre de liste : elle s'accroche à ce bord. Elle s'accroche aussi aux bords de l'écran, ce qui permet d'aligner plusieurs notes coin contre coin. En redimensionnant par un bord, elle s'aligne aussi sur le bord de la note voisine. Continuez à faire glisser et elle se détache.
+
 **Quand vous avez trop de notes pour en retrouver une**
 Cliquez sur la loupe dans la barre de titre de la fenêtre de liste et tapez ce que vous cherchez. Seules restent les notes qui contiennent ce texte dans le titre ou le corps. Appuyez sur **ÉCHAP** pour fermer la recherche et revoir toute la liste.
+
+**Quand vous voulez trouver un mot dans une longue note**
+Appuyez sur **Ctrl+F** dans une note : une zone de recherche s'ouvre à la place de la barre de titre. Au fil de la frappe, l'occurrence est sélectionnée dans le corps, et la zone indique laquelle sur combien (ex. 1/3). Passez à la suivante avec **Entrée**, **F3**, **↓** ou le bouton du bas, et à la précédente avec **Shift+Entrée**, **Shift+F3**, **↑** ou le bouton du haut. Après la dernière, on repart de la première, et majuscules et minuscules sont traitées de la même façon. Appuyez sur **Échap** pour revenir au corps avec l'occurrence toujours sélectionnée, prête à être modifiée.
 
 **Quand vous voulez seulement renommer une note**
 Cliquez sur le titre de la note puis, un instant après, cliquez à nouveau (comme pour renommer un fichier dans l'Explorateur de fichiers), double-cliquez dessus, ou faites un clic droit sur la barre de titre → **Modifier**. **Entrée** valide, **Échap** rétablit l'ancien titre. Cliquer ailleurs conserve aussi ce que vous avez tapé.

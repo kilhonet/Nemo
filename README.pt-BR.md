@@ -26,7 +26,9 @@ As notas são **salvas primeiro neste PC**, então você pode usar o Nemo sem en
 - **6 cores** — Padrão · Amarelo · Verde · Azul · Roxo · Rosa. Na lista, cada linha aparece na cor da sua nota, para distinguir de relance.
 - **Sempre visível** — uma nota fixada nunca fica escondida atrás de outras janelas.
 - **Pesquisa de notas** — a lupa da janela da lista pesquisa títulos e corpos.
+- **Localizar na nota** — pressione **Ctrl+F** numa nota para achar texto no corpo enquanto digita, com o número da ocorrência atual e o total.
 - **Sua própria ordem** — arraste as notas na lista para reordená-las. A ordem também vale nos seus outros PCs conectados.
+- **Janelas com ímã** — ao mover ou redimensionar uma nota ou a janela da lista, ela gruda nas outras notas, na janela da lista e nas bordas da tela, e tudo fica bem alinhado.
 - **Atalho de nova nota** — pressione **Ctrl+Shift+N** em qualquer programa para abrir uma nota nova. A tecla pode ser trocada.
 - **Funciona sem servidor** — entrar numa conta é opcional. Ao sair, as notas deste PC continuam.
 - **Sincronização entre PCs e a web** — com a conta conectada, o Nemo sincroniza com o servidor 2 segundos depois de salvar, a cada 10 minutos ou quando você clica em **Sincronizar**. Se a mesma nota foi editada em dois lugares, nenhuma edição é descartada: as duas ficam, uma como **cópia de conflito**.
@@ -41,7 +43,7 @@ As notas são **salvas primeiro neste PC**, então você pode usar o Nemo sem en
 | Instalador | [Baixar](https://down.kilho.net/nemo?lang=pt) |
 | Portátil (ZIP) | [Baixar](https://down.kilho.net/nemo?lang=pt&nosetup) |
 
-Na primeira instalação, o instalador ativa **Iniciar com o Windows**. Na versão portátil, descompacte o ZIP e execute `Nemo.exe`. **Iniciar com o Windows** está disponível apenas na versão instalada. A versão portátil guarda suas notas na mesma pasta do programa, então mover a pasta leva as notas junto.
+Ao instalar, o instalador ativa **Iniciar com o Windows**, e **Create a desktop shortcut** na primeira tela da instalação (ligado por padrão) coloca um ícone do Nemo na área de trabalho. Na versão portátil, descompacte o ZIP e execute `Nemo.exe`. **Iniciar com o Windows** está disponível apenas na versão instalada. A versão portátil guarda suas notas na mesma pasta do programa, então mover a pasta leva as notas junto.
 
 ## Uso
 
@@ -63,7 +65,7 @@ Na primeira instalação, o instalador ativa **Iniciar com o Windows**. Na vers�
 | Lupa (barra de título) | Pesquisar notas. Procura nos títulos e corpos; **ESC** fecha |
 | Engrenagem (barra de título) | Configurações |
 | ✕ (barra de título) | Esconde a janela da lista na bandeja. O Nemo continua aberto |
-| Lista de notas | Notas novas entram no topo, e você pode arrastá-las para mudar a ordem. Cada linha fica na cor da sua nota. **↑** e **↓** movem a seleção; clique duplo para abrir a nota. A barra de rolagem só aparece com o mouse sobre ela ou durante a rolagem |
+| Lista de notas | Notas novas entram no topo, e você pode arrastá-las para mudar a ordem. Cada linha fica na cor da sua nota. **↑** e **↓** movem a seleção; clique duplo para abrir a nota. Passe o mouse sobre uma linha para ver a data de modificação. A barra de rolagem só aparece com o mouse sobre ela ou durante a rolagem |
 | Barra de status, esquerda | **Notas: n** |
 | Barra de status, direita — ícone de nuvem | Conexão com o servidor. Passe o mouse para ver **Salvo apenas neste PC** · **Conectado ao servidor (conta)** · **Última sincronização**; clique para abrir a página **Servidor** das Configurações |
 
@@ -75,6 +77,7 @@ Na primeira instalação, o instalador ativa **Iniciar com o Windows**. Na vers�
 | Alfinete | Liga ou desliga **Sempre visível**. Desligado aparece como um alfinete riscado |
 | ✕ | Salvar e fechar |
 | Corpo | O texto da nota. **Tab** insere 4 espaços. A barra de rolagem só aparece com o mouse sobre ela ou durante a rolagem |
+| Caixa de localizar (**Ctrl+F**) | Abre no lugar da barra de título. Mostra dentro da caixa a ocorrência atual e o total (ex.: 1/3), com os botões Anterior/Próximo e ✕ ao lado |
 | Bordas | Arraste para redimensionar |
 
 **Menu do botão direito**
@@ -82,10 +85,10 @@ Na primeira instalação, o instalador ativa **Iniciar com o Windows**. Na vers�
 | Menu | Onde | O que faz |
 |---|---|---|
 | **Nova nota** | Lista · Bandeja | Abre uma nota em branco |
-| **Lista** | Bandeja (quando a janela da lista está escondida) | Mostra a janela da lista de novo |
+| **Ver lista** | Bandeja (quando a janela da lista está escondida) | Mostra a janela da lista de novo |
+| **Alterar cor ▸** | Lista (sobre uma nota) · Barra de título da nota | Escolha uma das 6 cores. Salvo na hora |
 | **Editar** | Lista (sobre uma nota) · Barra de título da nota | Abre a nota / renomeia |
 | **Excluir** | Lista (sobre uma nota) · Barra de título da nota | Pergunta uma vez e exclui |
-| **Cor ▸** | Lista (sobre uma nota) · Barra de título da nota | Escolha uma das 6 cores. Salvo na hora |
 | **Configurações** | Lista · Bandeja | Abre as Configurações |
 | **Kilho.net** | Lista · Bandeja | Página de apresentação do Nemo |
 | **Sair** | Lista · Bandeja | Pergunta uma vez e fecha o Nemo. As notas abertas voltam na próxima abertura |
@@ -99,16 +102,22 @@ Mesmo usando outro programa, pressione **Ctrl+Shift+N** e uma nota nova aparece 
 Clique no alfinete da nota para ligar **Sempre visível**; outras janelas não vão cobri-la. Clique de novo para desligar. A fixação também volta na próxima abertura.
 
 **Quando suas notas ficam escondidas atrás de outras janelas**
-Clique com o botão esquerdo no ícone do Nemo na bandeja para trazer todas as notas abertas para a frente. A janela da lista fica onde está. Se não houver nenhuma nota aberta, a janela da lista abre no lugar. Se precisar da janela da lista com notas abertas, clique com o botão direito no ícone da bandeja e escolha **Lista**.
+Clique com o botão esquerdo no ícone do Nemo na bandeja para trazer todas as notas abertas para a frente. A janela da lista fica onde está. Se não houver nenhuma nota aberta, a janela da lista abre no lugar. Se precisar da janela da lista com notas abertas, clique duas vezes no ícone da bandeja, ou clique com o botão direito nele e escolha **Ver lista**.
 
 **Quando você quer separar as notas por tipo**
-Combine as cores — amarelo para tarefas, azul para trabalho, e assim por diante. Clique com o botão direito na barra de título de uma nota ou numa nota da lista → **Cor ▸**, e a nota e a linha dela na lista mudam de cor na hora.
+Combine as cores — amarelo para tarefas, azul para trabalho, e assim por diante. Clique com o botão direito na barra de título de uma nota ou numa nota da lista → **Alterar cor ▸**, e a nota e a linha dela na lista mudam de cor na hora.
 
 **Quando você quer as notas mais usadas no topo**
 Pressione uma nota na lista e arraste-a até onde quiser. Arrastar até a borda da lista faz ela rolar sozinha. A nova ordem é salva na hora e, se você estiver conectado, a lista nos seus outros PCs segue a mesma ordem. Notas novas entram no topo.
 
+**Quando você quer as notas bem alinhadas**
+Arraste uma nota para perto de outra nota ou da janela da lista e ela gruda naquela borda. Ela também gruda nas bordas da tela, então dá para alinhar várias notas canto com canto. Ao redimensionar arrastando uma borda, ela também se ajusta à borda da nota ao lado. Continue arrastando e ela se solta.
+
 **Quando há notas demais para achar uma**
 Clique na lupa da barra de título da janela da lista e digite o que procura. Ficam só as notas com esse texto no título ou no corpo. Pressione **ESC** para fechar a pesquisa e ver a lista inteira de novo.
+
+**Quando você quer achar uma palavra numa nota longa**
+Pressione **Ctrl+F** numa nota e uma caixa de localizar abre no lugar da barra de título. Enquanto você digita, a ocorrência fica selecionada no corpo, e a caixa mostra qual é de quantas (ex.: 1/3). Vá para a próxima com **Enter**, **F3**, **↓** ou o botão de baixo, e para a anterior com **Shift+Enter**, **Shift+F3**, **↑** ou o botão de cima. Depois da última, volta para a primeira, e maiúsculas e minúsculas são tratadas igual. Pressione **Esc** para voltar ao corpo com a ocorrência ainda selecionada, pronta para editar.
 
 **Quando você só quer renomear uma nota**
 Clique no título da nota e, um instante depois, clique de novo (como ao renomear um arquivo no Explorador de Arquivos), dê um clique duplo ou clique com o botão direito na barra de título → **Editar**. **Enter** confirma, **Esc** volta ao título anterior. Clicar em outro lugar também mantém o que você digitou.

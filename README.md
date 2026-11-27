@@ -26,7 +26,9 @@ Notes are **saved on this PC first**, so you can use Nemo without signing in and
 - **6 colors** — Default · Yellow · Green · Blue · Purple · Pink. The list shows each row in its note's color, so you can tell them apart at a glance.
 - **Always on top** — a pinned note never gets hidden behind other windows.
 - **Note search** — the magnifier in the list window searches titles and bodies.
+- **Find in a note** — press **Ctrl+F** in a note to find text in its body as you type, with the current match number and the total count.
 - **Your own order** — drag notes in the list to reorder them. The order carries over to your other signed-in PCs.
+- **Window magnet** — when you move or resize a note or the list window, it snaps to other notes, the list window and the screen edges, so everything lines up neatly.
 - **New note shortcut** — press **Ctrl+Shift+N** from any program to open a new note. You can change the key.
 - **Works without a server** — signing in is optional. When you sign out, the notes on this PC stay.
 - **Sync across PCs and the web** — once signed in, Nemo syncs with the server 2 seconds after saving, every 10 minutes, or when you click **Sync now**. If the same note was edited in two places, neither edit is thrown away: both are kept, one as a **conflict copy**.
@@ -41,7 +43,7 @@ Notes are **saved on this PC first**, so you can use Nemo without signing in and
 | Installer | [Download](https://down.kilho.net/nemo?lang=en) |
 | Portable (ZIP) | [Download](https://down.kilho.net/nemo?lang=en&nosetup) |
 
-A first-time install of the installer version turns on **Run at startup**. For the portable version, unzip it and run `Nemo.exe`. **Run at startup** is available only in the installed version. The portable version keeps your notes in the same folder as the program, so moving the folder moves your notes with it.
+Installing the installer version turns on **Run at startup**, and **Create a desktop shortcut** on the first setup screen (on by default) puts a Nemo icon on your desktop. For the portable version, unzip it and run `Nemo.exe`. **Run at startup** is available only in the installed version. The portable version keeps your notes in the same folder as the program, so moving the folder moves your notes with it.
 
 ## Usage
 
@@ -63,7 +65,7 @@ A first-time install of the installer version turns on **Run at startup**. For t
 | Magnifier (caption) | Search notes. Looks in titles and bodies; **ESC** closes it |
 | Gear (caption) | Settings |
 | ✕ (caption) | Hides the list window to the tray. Nemo keeps running |
-| Note list | New notes go on top, and you can drag notes to reorder them. Each row is in its note's color. **↑** and **↓** move the selection; double-click to open the note. The scroll bar shows only while the mouse is over it or while scrolling |
+| Note list | New notes go on top, and you can drag notes to reorder them. Each row is in its note's color. **↑** and **↓** move the selection; double-click to open the note. Hover over a row to see when it was modified. The scroll bar shows only while the mouse is over it or while scrolling |
 | Status bar, left | **Notes: n** |
 | Status bar, right — cloud icon | Server connection. Hover to see **Saved on this PC only** · **Connected to server (account)** · **Last sync**; click to open the **Server** page of Settings |
 
@@ -75,6 +77,7 @@ A first-time install of the installer version turns on **Run at startup**. For t
 | Pin | Turns **Always on top** on or off. Off is shown as a pin with a slash |
 | ✕ | Save and close |
 | Body | The note's text. **Tab** inserts 4 spaces. The scroll bar shows only while the mouse is over it or while scrolling |
+| Find box (**Ctrl+F**) | Opens over the title bar. Shows the match number and total inside the box (e.g. 1/3), with Previous/Next buttons and ✕ beside it |
 | Edges | Drag to resize |
 
 **Right-click menu**
@@ -82,10 +85,10 @@ A first-time install of the installer version turns on **Run at startup**. For t
 | Menu | Where | What it does |
 |---|---|---|
 | **New note** | List · Tray | Opens a blank note |
-| **List** | Tray (when the list window is hidden) | Shows the list window again |
+| **Show list** | Tray (when the list window is hidden) | Shows the list window again |
+| **Change color ▸** | List (on a note) · Note title bar | Pick one of the 6 colors. Saved right away |
 | **Edit** | List (on a note) · Note title bar | Opens the note / renames it |
 | **Delete** | List (on a note) · Note title bar | Asks once, then deletes |
-| **Color ▸** | List (on a note) · Note title bar | Pick one of the 6 colors. Saved right away |
 | **Settings** | List · Tray | Opens Settings |
 | **Kilho.net** | List · Tray | Nemo's introduction page |
 | **Quit** | List · Tray | Asks once, then closes Nemo. Open notes come back on the next launch |
@@ -99,16 +102,22 @@ Even while you're in another program, press **Ctrl+Shift+N** and a new note pops
 Click the note's pin to turn on **Always on top**; other windows won't cover it. Click again to turn it off. The pin is restored on the next launch, too.
 
 **When your notes are buried behind other windows**
-Left-click the Nemo tray icon to bring every open note to the front. The list window stays where it is. If no notes are open, the list window opens instead. If you need the list window while notes are open, right-click the tray icon and choose **List**.
+Left-click the Nemo tray icon to bring every open note to the front. The list window stays where it is. If no notes are open, the list window opens instead. If you need the list window while notes are open, double-click the tray icon, or right-click it and choose **Show list**.
 
 **When you want to sort notes by kind**
-Pick a color scheme — yellow for to-dos, blue for work, and so on. Right-click a note's title bar or a note in the list → **Color ▸**, and both the note and its row in the list change color right away.
+Pick a color scheme — yellow for to-dos, blue for work, and so on. Right-click a note's title bar or a note in the list → **Change color ▸**, and both the note and its row in the list change color right away.
 
 **When you want the notes you use most at the top**
 Press on a note in the list and drag it where you want it. Dragging to the edge of the list scrolls it for you. The new order is saved right away, and if you are signed in, the list on your other PCs follows the same order. New notes are added at the top.
 
+**When you want your notes neatly lined up**
+Drag a note close to another note or the list window and it snaps to that edge. It snaps to the screen edges too, so you can line up several notes corner to corner. Resizing by dragging an edge also snaps to the edge of the note next to it. Keep dragging and it comes loose.
+
 **When you have too many notes to find one**
 Click the magnifier in the list window's caption and type what you're looking for. Only notes with that text in the title or body remain. Press **ESC** to close the search and see the whole list again.
+
+**When you want to find a word in a long note**
+Press **Ctrl+F** in a note and a find box opens over the title bar. As you type, the match is selected in the body, and the box shows which match it is out of how many (e.g. 1/3). Go to the next match with **Enter**, **F3**, **↓** or the down button, and to the previous one with **Shift+Enter**, **Shift+F3**, **↑** or the up button. After the last match it wraps to the first, and upper and lower case are treated the same. Press **Esc** to return to the body with the match still selected, ready to edit.
 
 **When you only want to rename a note**
 Click the note's title, then click it once more a moment later (just like renaming a file in File Explorer), double-click it, or right-click the title bar → **Edit**. **Enter** confirms, **Esc** brings back the old title. Clicking somewhere else also keeps what you typed.
