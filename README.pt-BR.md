@@ -1,12 +1,12 @@
 # Nemo
 
-**Notas adesivas gratuitas para a área de trabalho do Windows. As notas são salvas na hora neste PC e, ao entrar na sua conta, você usa as mesmas notas em vários PCs e na web.**
+**Notas adesivas gratuitas para a área de trabalho do Windows e do macOS. As notas são salvas na hora neste PC e, ao entrar na sua conta, você usa as mesmas notas em vários PCs e na web.**
 
 [English](README.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [Español](README.es.md) · Português (Brasil) · [Français](README.fr.md)
 
 > Este documento é uma tradução. Em caso de divergência, a [versão em coreano](README.ko.md) prevalece.
 
-![Platform](https://img.shields.io/badge/platform-Windows%207%20%2F%208%20%2F%2010%20%2F%2011-0078D4)
+![Platform](https://img.shields.io/badge/platform-Windows%207%20%2F%208%20%2F%2010%20%2F%2011%20%7C%20macOS%2013%2B-0078D4)
 ![License](https://img.shields.io/badge/license-Freeware-brightgreen)
 [![Download](https://img.shields.io/badge/download-kilho.net-orange)](https://down.kilho.net/nemo?lang=pt)
 
@@ -26,15 +26,15 @@ As notas são **salvas primeiro neste PC**, então você pode usar o Nemo sem en
 - **6 cores** — Padrão · Amarelo · Verde · Azul · Roxo · Rosa. Na lista, cada linha aparece na cor da sua nota, para distinguir de relance.
 - **Sempre visível** — uma nota fixada nunca fica escondida atrás de outras janelas.
 - **Pesquisa de notas** — a lupa da janela da lista pesquisa títulos e corpos.
-- **Localizar na nota** — pressione **Ctrl+F** numa nota para achar texto no corpo enquanto digita, com o número da ocorrência atual e o total.
+- **Localizar na nota** — pressione **Ctrl+F** (**⌘F** no macOS) numa nota para achar texto no corpo enquanto digita, com o número da ocorrência atual e o total.
 - **Sua própria ordem** — arraste as notas na lista para reordená-las. A ordem também vale nos seus outros PCs conectados.
 - **Janelas com ímã** — ao mover ou redimensionar uma nota ou a janela da lista, ela gruda nas outras notas, na janela da lista e nas bordas da tela, e tudo fica bem alinhado.
-- **Atalho de nova nota** — pressione **Ctrl+Shift+N** em qualquer programa para abrir uma nota nova. A tecla pode ser trocada.
+- **Atalho de nova nota** — pressione **Ctrl+Shift+N** (**⌃⇧N** no macOS) em qualquer programa para abrir uma nota nova. A tecla pode ser trocada.
 - **Funciona sem servidor** — entrar numa conta é opcional. Ao sair, as notas deste PC continuam.
 - **Sincronização entre PCs e a web** — com a conta conectada, o Nemo sincroniza com o servidor 2 segundos depois de salvar, a cada 10 minutos ou quando você clica em **Sincronizar**. Se a mesma nota foi editada em dois lugares, nenhuma edição é descartada: as duas ficam, uma como **cópia de conflito**.
 - **Login seguro pelo navegador** — você nunca digita sua senha no Nemo. O login com a conta Kilho.net é feito no navegador que você já usa (OAuth 2.0 + PKCE).
 - **Emoji** — coloque emoji nos títulos e corpos.
-- **22 idiomas** — segue o idioma de exibição do Windows, ou escolha um nas Configurações.
+- **22 idiomas** — segue o formato regional no Windows e o seu idioma preferido no macOS, ou escolha um nas Configurações.
 
 ## Download / Instalação
 
@@ -42,8 +42,11 @@ As notas são **salvas primeiro neste PC**, então você pode usar o Nemo sem en
 |---|---|
 | Instalador | [Baixar](https://down.kilho.net/nemo?lang=pt) |
 | Portátil (ZIP) | [Baixar](https://down.kilho.net/nemo?lang=pt&nosetup) |
+| macOS (dmg) | [Baixar](https://down.kilho.net/nemo?lang=pt&mac) |
 
-Ao instalar, o instalador ativa **Iniciar com o Windows**, e **Create a desktop shortcut** na primeira tela da instalação (ligado por padrão) coloca um ícone do Nemo na área de trabalho. Na versão portátil, descompacte o ZIP e execute `Nemo.exe`. **Iniciar com o Windows** está disponível apenas na versão instalada. A versão portátil guarda suas notas na mesma pasta do programa, então mover a pasta leva as notas junto.
+Ao instalar, o instalador ativa **Iniciar com o sistema**, e **Create a desktop shortcut** na primeira tela da instalação (ligado por padrão) coloca um ícone do Nemo na área de trabalho. Na versão portátil, descompacte o ZIP e execute `Nemo.exe`. **Iniciar com o sistema** está disponível na versão instalada. A versão portátil guarda suas notas na mesma pasta do programa, então mover a pasta leva as notas junto.
+
+No macOS, abra o dmg e arraste o Nemo para a pasta Aplicativos. As telas e os recursos são quase os mesmos, e o ícone do Nemo fica na barra de menus em vez da bandeja. Nas instruções abaixo, leia a bandeja como a barra de menus, **Ctrl+F** como **⌘F** e o atalho de nova nota como **⌃⇧N**.
 
 ## Uso
 
@@ -132,7 +135,7 @@ Clique no **✕** da janela da lista; ela vai para a bandeja e suas notas contin
 Mesmo que você desligue o Windows ou saia do Nemo com notas abertas, elas reaparecem no mesmo lugar e tamanho na próxima vez que você abrir o Nemo. Se uma nota fosse parar fora da tela porque a configuração de monitores mudou, ela é trazida de volta para dentro da tela.
 
 **Quando você quer ver suas notas toda vez que o PC liga**
-Ative **Iniciar com o Windows** em Configurações → **Geral** (com o instalador já vem ativado). Esta opção só está disponível na versão instalada; na versão portátil ela aparece esmaecida. Quando o Windows inicia, o Nemo abre discretamente na bandeja, sem a janela da lista, e só as notas que você deixou abertas aparecem na área de trabalho.
+Ative **Iniciar com o sistema** em Configurações → **Geral** (com o instalador já vem ativado). No Windows, esta opção é para a versão instalada, e no macOS ela é ativada no mesmo lugar. Quando o computador inicia, o Nemo abre discretamente, sem a janela da lista, e só as notas que você deixou abertas aparecem na área de trabalho.
 
 **Quando você quer as mesmas notas no trabalho e em casa**
 Nos dois PCs, clique em **Entrar** em Configurações → **Servidor**. O navegador abre; entre com sua conta Kilho.net e, quando aparecer a página "Login realizado", feche-a e volte ao Nemo. A partir daí as notas se sincronizam sozinhas 2 segundos depois de salvar e a cada 10 minutos. Para sincronizar agora, clique em **Sincronizar**.
@@ -173,19 +176,20 @@ Abra pela engrenagem da janela da lista ou por **Configurações** no menu do bo
 
 | Página | Item | Padrão |
 |---|---|---|
-| Geral | Iniciar com o Windows | Ligado no instalador (indisponível na versão portátil) |
-| Geral | Atalho (nova nota) | Ctrl+Shift+N |
-| Geral | Idioma | Sistema (idioma de exibição do Windows) |
+| Geral | Iniciar com o sistema | Ligado no instalador, desligado no macOS |
+| Geral | Atalho (nova nota) | Ctrl+Shift+N (⌃⇧N no macOS) |
+| Geral | Idioma | Sistema |
 | Servidor | Conta — Entrar / Sair | Sem login |
 | Servidor | Sincronização — hora da última sincronização, Sincronizar | Aparece só com a conta conectada |
 | Sobre | Versão · Autor · Site · Licenças | — |
 
-Com **Sistema**, o idioma segue o idioma de exibição do Windows; escolha um na lista e ele troca na hora. O árabe é exibido da direita para a esquerda.
+Com **Sistema**, o idioma segue o formato regional no Windows e o primeiro dos seus idiomas preferidos no macOS; escolha um na lista e ele troca na hora. O árabe é exibido da direita para a esquerda.
 
 ## Requisitos
 
 - Windows 7 · 8 · 8.1 · 10 · 11 (32 bits · 64 bits)
 - O Windows 7 precisa do Service Pack 1 (SP1) e das atualizações mais recentes do Windows.
+- Ou macOS 13 ou posterior (Intel · Apple Silicon)
 - Não precisa de runtime adicional.
 - Conexão com a internet e conta Kilho.net são necessárias só para a sincronização com o servidor.
 

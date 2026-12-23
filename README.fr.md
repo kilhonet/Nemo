@@ -1,12 +1,12 @@
 # Nemo
 
-**Des pense-bêtes gratuits pour le bureau de Windows. Les notes sont enregistrées tout de suite sur ce PC et, une fois connecté, vous retrouvez les mêmes notes sur plusieurs PC et sur le web.**
+**Des pense-bêtes gratuits pour le bureau de Windows et de macOS. Les notes sont enregistrées tout de suite sur ce PC et, une fois connecté, vous retrouvez les mêmes notes sur plusieurs PC et sur le web.**
 
 [English](README.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · Français
 
 > Ce document est une traduction. En cas de différence, la [version coréenne](README.ko.md) fait foi.
 
-![Platform](https://img.shields.io/badge/platform-Windows%207%20%2F%208%20%2F%2010%20%2F%2011-0078D4)
+![Platform](https://img.shields.io/badge/platform-Windows%207%20%2F%208%20%2F%2010%20%2F%2011%20%7C%20macOS%2013%2B-0078D4)
 ![License](https://img.shields.io/badge/license-Freeware-brightgreen)
 [![Download](https://img.shields.io/badge/download-kilho.net-orange)](https://down.kilho.net/nemo?lang=fr)
 
@@ -26,15 +26,15 @@ Les notes sont **d'abord enregistrées sur ce PC** : vous pouvez donc utiliser N
 - **6 couleurs** — Par défaut · Jaune · Vert · Bleu · Violet · Rose. Dans la liste, chaque ligne prend la couleur de sa note : on les distingue d'un coup d'œil.
 - **Toujours au premier plan** — une note épinglée n'est jamais cachée derrière d'autres fenêtres.
 - **Recherche dans les notes** — la loupe de la fenêtre de liste cherche dans les titres et les corps.
-- **Rechercher dans une note** — appuyez sur **Ctrl+F** dans une note pour trouver du texte dans son corps au fil de la frappe, avec le numéro de l'occurrence et le nombre total.
+- **Rechercher dans une note** — appuyez sur **Ctrl+F** (**⌘F** sous macOS) dans une note pour trouver du texte dans son corps au fil de la frappe, avec le numéro de l'occurrence et le nombre total.
 - **Votre propre ordre** — faites glisser les notes dans la liste pour les réordonner. L'ordre est repris sur vos autres PC connectés.
 - **Fenêtres aimantées** — quand vous déplacez ou redimensionnez une note ou la fenêtre de liste, elle s'accroche aux autres notes, à la fenêtre de liste et aux bords de l'écran : tout s'aligne proprement.
-- **Raccourci pour une nouvelle note** — appuyez sur **Ctrl+Shift+N** depuis n'importe quel programme pour ouvrir une nouvelle note. La touche peut être changée.
+- **Raccourci pour une nouvelle note** — appuyez sur **Ctrl+Shift+N** (**⌃⇧N** sous macOS) depuis n'importe quel programme pour ouvrir une nouvelle note. La touche peut être changée.
 - **Fonctionne sans serveur** — la connexion est facultative. Quand vous vous déconnectez, les notes de ce PC restent.
 - **Synchronisation entre PC et web** — une fois connecté, Nemo se synchronise avec le serveur 2 secondes après l'enregistrement, toutes les 10 minutes ou quand vous cliquez sur **Synchroniser**. Si la même note a été modifiée à deux endroits, aucune modification n'est perdue : les deux sont conservées, l'une en **copie en conflit**.
 - **Connexion sécurisée par le navigateur** — vous ne saisissez jamais votre mot de passe dans Nemo. Vous vous connectez avec votre compte Kilho.net dans le navigateur que vous utilisez déjà (OAuth 2.0 + PKCE).
 - **Emoji** — ajoutez des emoji dans les titres et les corps.
-- **22 langues** — suit la langue d'affichage de Windows, ou choisissez-en une dans les Paramètres.
+- **22 langues** — suit le format régional sous Windows et votre langue préférée sous macOS, ou choisissez-en une dans les Paramètres.
 
 ## Téléchargement / Installation
 
@@ -42,8 +42,11 @@ Les notes sont **d'abord enregistrées sur ce PC** : vous pouvez donc utiliser N
 |---|---|
 | Programme d'installation | [Télécharger](https://down.kilho.net/nemo?lang=fr) |
 | Portable (ZIP) | [Télécharger](https://down.kilho.net/nemo?lang=fr&nosetup) |
+| macOS (dmg) | [Télécharger](https://down.kilho.net/nemo?lang=fr&mac) |
 
-L'installation avec le programme d'installation active **Lancer au démarrage**, et **Create a desktop shortcut** sur le premier écran d'installation (cochée par défaut) place une icône Nemo sur le bureau. Pour la version portable, décompressez le ZIP et lancez `Nemo.exe`. **Lancer au démarrage** n'est disponible que dans la version installée. La version portable garde vos notes dans le même dossier que le programme : déplacer le dossier déplace vos notes avec lui.
+L'installation avec le programme d'installation active **Lancer au démarrage**, et **Create a desktop shortcut** sur le premier écran d'installation (cochée par défaut) place une icône Nemo sur le bureau. Pour la version portable, décompressez le ZIP et lancez `Nemo.exe`. **Lancer au démarrage** est disponible dans la version installée. La version portable garde vos notes dans le même dossier que le programme : déplacer le dossier déplace vos notes avec lui.
+
+Sous macOS, ouvrez le dmg et faites glisser Nemo dans le dossier Applications. Les écrans et les fonctions sont pour l'essentiel identiques, et l'icône de Nemo se trouve dans la barre des menus au lieu de la zone de notification. Dans les instructions ci-dessous, lisez la zone de notification comme la barre des menus, **Ctrl+F** comme **⌘F** et le raccourci de nouvelle note comme **⌃⇧N**.
 
 ## Utilisation
 
@@ -132,7 +135,7 @@ Cliquez sur le **✕** de la fenêtre de liste ; elle passe dans la zone de noti
 Même si vous éteignez Windows ou quittez Nemo avec des notes ouvertes, elles réapparaissent au même endroit et à la même taille au prochain lancement de Nemo. Si une note devait se retrouver hors de l'écran parce que la configuration des écrans a changé, elle est ramenée dans l'écran.
 
 **Quand vous voulez voir vos notes à chaque démarrage du PC**
-Activez **Lancer au démarrage** dans Paramètres → **Général** (c'est déjà activé avec le programme d'installation). Cette option n'est disponible que dans la version installée ; dans la version portable, elle est grisée. Au démarrage de Windows, Nemo se lance discrètement dans la zone de notification sans la fenêtre de liste, et seules les notes laissées ouvertes apparaissent sur le bureau.
+Activez **Lancer au démarrage** dans Paramètres → **Général** (c'est déjà activé avec le programme d'installation). Sous Windows, cette option concerne la version installée ; sous macOS, elle s'active au même endroit. Au démarrage de l'ordinateur, Nemo se lance discrètement sans la fenêtre de liste, et seules les notes laissées ouvertes apparaissent sur le bureau.
 
 **Quand vous voulez les mêmes notes au bureau et à la maison**
 Sur les deux PC, cliquez sur **Connexion** dans Paramètres → **Serveur**. Le navigateur s'ouvre ; connectez-vous avec votre compte Kilho.net et, quand la page « Connecté » s'affiche, fermez-la et revenez à Nemo. Dès lors, les notes se synchronisent seules 2 secondes après l'enregistrement et toutes les 10 minutes. Pour synchroniser tout de suite, cliquez sur **Synchroniser**.
@@ -173,19 +176,20 @@ Ouvrez-la avec l'engrenage de la fenêtre de liste ou **Paramètres** dans le me
 
 | Page | Élément | Par défaut |
 |---|---|---|
-| Général | Lancer au démarrage | Activé avec le programme d'installation (non disponible en version portable) |
-| Général | Raccourci (nouvelle note) | Ctrl+Shift+N |
-| Général | Langue | Système (langue d'affichage de Windows) |
+| Général | Lancer au démarrage | Activé avec le programme d'installation, désactivé sous macOS |
+| Général | Raccourci (nouvelle note) | Ctrl+Shift+N (⌃⇧N sous macOS) |
+| Général | Langue | Système |
 | Serveur | Compte — Connexion / Déconnexion | Non connecté |
 | Serveur | Synchronisation — heure de la dernière synchro, Synchroniser | Affiché uniquement une fois connecté |
 | À propos | Version · Auteur · Site web · Licences | — |
 
-Avec **Système**, la langue suit la langue d'affichage de Windows ; choisissez-en une dans la liste et elle change sur-le-champ. L'arabe s'affiche de droite à gauche.
+Avec **Système**, la langue suit le format régional sous Windows et la première de vos langues préférées sous macOS ; choisissez-en une dans la liste et elle change sur-le-champ. L'arabe s'affiche de droite à gauche.
 
 ## Configuration requise
 
 - Windows 7 · 8 · 8.1 · 10 · 11 (32 bits · 64 bits)
 - Windows 7 nécessite le Service Pack 1 (SP1) et les dernières mises à jour de Windows.
+- Ou macOS 13 ou version ultérieure (Intel · Apple Silicon)
 - Aucun runtime supplémentaire nécessaire.
 - Une connexion internet et un compte Kilho.net ne sont nécessaires que pour la synchronisation avec le serveur.
 

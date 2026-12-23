@@ -1,12 +1,12 @@
 # Nemo
 
-**Free sticky notes for your Windows desktop. Notes are saved on this PC right away, and once you sign in you can use the same notes on several PCs and on the web.**
+**Free sticky notes for your Windows or macOS desktop. Notes are saved on this PC right away, and once you sign in you can use the same notes on several PCs and on the web.**
 
 English · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md)
 
 > This document is a translation. If anything differs, the [Korean version](README.ko.md) is authoritative.
 
-![Platform](https://img.shields.io/badge/platform-Windows%207%20%2F%208%20%2F%2010%20%2F%2011-0078D4)
+![Platform](https://img.shields.io/badge/platform-Windows%207%20%2F%208%20%2F%2010%20%2F%2011%20%7C%20macOS%2013%2B-0078D4)
 ![License](https://img.shields.io/badge/license-Freeware-brightgreen)
 [![Download](https://img.shields.io/badge/download-kilho.net-orange)](https://down.kilho.net/nemo?lang=en)
 
@@ -26,15 +26,15 @@ Notes are **saved on this PC first**, so you can use Nemo without signing in and
 - **6 colors** — Default · Yellow · Green · Blue · Purple · Pink. The list shows each row in its note's color, so you can tell them apart at a glance.
 - **Always on top** — a pinned note never gets hidden behind other windows.
 - **Note search** — the magnifier in the list window searches titles and bodies.
-- **Find in a note** — press **Ctrl+F** in a note to find text in its body as you type, with the current match number and the total count.
+- **Find in a note** — press **Ctrl+F** (**⌘F** on macOS) in a note to find text in its body as you type, with the current match number and the total count.
 - **Your own order** — drag notes in the list to reorder them. The order carries over to your other signed-in PCs.
 - **Window magnet** — when you move or resize a note or the list window, it snaps to other notes, the list window and the screen edges, so everything lines up neatly.
-- **New note shortcut** — press **Ctrl+Shift+N** from any program to open a new note. You can change the key.
+- **New note shortcut** — press **Ctrl+Shift+N** (**⌃⇧N** on macOS) from any program to open a new note. You can change the key.
 - **Works without a server** — signing in is optional. When you sign out, the notes on this PC stay.
 - **Sync across PCs and the web** — once signed in, Nemo syncs with the server 2 seconds after saving, every 10 minutes, or when you click **Sync now**. If the same note was edited in two places, neither edit is thrown away: both are kept, one as a **conflict copy**.
 - **Secure sign-in through your browser** — you never type your password into Nemo. You sign in with your Kilho.net account in the browser you already use (OAuth 2.0 + PKCE).
 - **Emoji** — put emoji in titles and bodies.
-- **22 languages** — follows the Windows display language, or pick one yourself in Settings.
+- **22 languages** — follows the regional format on Windows and your preferred language on macOS, or pick one yourself in Settings.
 
 ## Download / Installation
 
@@ -42,8 +42,11 @@ Notes are **saved on this PC first**, so you can use Nemo without signing in and
 |---|---|
 | Installer | [Download](https://down.kilho.net/nemo?lang=en) |
 | Portable (ZIP) | [Download](https://down.kilho.net/nemo?lang=en&nosetup) |
+| macOS (dmg) | [Download](https://down.kilho.net/nemo?lang=en&mac) |
 
-Installing the installer version turns on **Run at startup**, and **Create a desktop shortcut** on the first setup screen (on by default) puts a Nemo icon on your desktop. For the portable version, unzip it and run `Nemo.exe`. **Run at startup** is available only in the installed version. The portable version keeps your notes in the same folder as the program, so moving the folder moves your notes with it.
+Installing the installer version turns on **Run at startup**, and **Create a desktop shortcut** on the first setup screen (on by default) puts a Nemo icon on your desktop. For the portable version, unzip it and run `Nemo.exe`. **Run at startup** is available in the installed version. The portable version keeps your notes in the same folder as the program, so moving the folder moves your notes with it.
+
+On macOS, open the dmg and drag Nemo to the Applications folder. The screens and features are mostly the same, and the Nemo icon sits in the menu bar instead of the tray. In the instructions below, read the tray as the menu bar, **Ctrl+F** as **⌘F**, and the new note shortcut as **⌃⇧N**.
 
 ## Usage
 
@@ -132,7 +135,7 @@ Click **✕** on the list window; it goes to the tray and your notes stay on the
 Even if you shut down Windows or quit Nemo with notes still open, they reappear in the same place and size the next time you start Nemo. If a note would land off screen because your monitor setup changed, it is moved back onto the screen.
 
 **When you want your notes every time the PC starts**
-Turn on **Run at startup** in Settings → **General** (it is already on with the installer). This option is available only in the installed version; in the portable version it is grayed out. When Windows starts, Nemo starts quietly in the tray without the list window, and only the notes you left open appear on the desktop.
+Turn on **Run at startup** in Settings → **General** (it is already on with the installer). On Windows this option is for the installed version, and on macOS you turn it on in the same place. When the computer starts, Nemo starts quietly without the list window, and only the notes you left open appear on the desktop.
 
 **When you want the same notes at work and at home**
 On both PCs, click **Sign in** in Settings → **Server**. Your browser opens; sign in with your Kilho.net account, and when the "Signed in" page appears, close it and return to Nemo. From then on, notes sync by themselves 2 seconds after saving and every 10 minutes. To sync right now, click **Sync now**.
@@ -173,19 +176,20 @@ Open it from the gear in the list window or **Settings** in the right-click menu
 
 | Page | Item | Default |
 |---|---|---|
-| General | Run at startup | On for the installer (not available in the portable version) |
-| General | Shortcut (new note) | Ctrl+Shift+N |
-| General | Language | System (Windows display language) |
+| General | Run at startup | On for the installer, off on macOS |
+| General | Shortcut (new note) | Ctrl+Shift+N (⌃⇧N on macOS) |
+| General | Language | System |
 | Server | Account — Sign in / Sign out | Not signed in |
 | Server | Sync — last sync time, Sync now | Shown only while signed in |
 | About | Version · Author · Website · Licenses | — |
 
-With **System**, the language follows the Windows display language; pick one from the list and it switches on the spot. Arabic is displayed right to left.
+With **System**, the language follows the regional format on Windows and the first of your preferred languages on macOS; pick one from the list and it switches on the spot. Arabic is displayed right to left.
 
 ## Requirements
 
 - Windows 7 · 8 · 8.1 · 10 · 11 (32-bit · 64-bit)
 - Windows 7 needs Service Pack 1 (SP1) and the latest Windows updates.
+- Or macOS 13 or later (Intel · Apple Silicon)
 - No extra runtime needed.
 - An internet connection and a Kilho.net account are needed only for server sync.
 
