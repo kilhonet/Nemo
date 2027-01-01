@@ -1,12 +1,12 @@
 # Nemo
 
-**Notas adhesivas gratuitas para el escritorio de Windows y macOS. Las notas se guardan al instante en este PC y, si inicias sesión, puedes usar las mismas notas en varios PC y en la web.**
+**Notas adhesivas gratuitas para el escritorio de Windows, macOS y Linux. Las notas se guardan al instante en este PC y, si inicias sesión, puedes usar las mismas notas en varios PC y en la web.**
 
 [English](README.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · Español · [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md)
 
 > Este documento es una traducción. Si hay alguna diferencia, la [versión coreana](README.ko.md) es la que prevalece.
 
-![Platform](https://img.shields.io/badge/platform-Windows%207%20%2F%208%20%2F%2010%20%2F%2011%20%7C%20macOS%2013%2B-0078D4)
+![Platform](https://img.shields.io/badge/platform-Windows%207%20%2F%208%20%2F%2010%20%2F%2011%20%7C%20macOS%2013%2B%20%7C%20Linux%20x64-0078D4)
 ![License](https://img.shields.io/badge/license-Freeware-brightgreen)
 [![Download](https://img.shields.io/badge/download-kilho.net-orange)](https://down.kilho.net/nemo?lang=es)
 
@@ -34,7 +34,7 @@ Las notas se **guardan primero en este PC**, así que puedes usar Nemo sin inici
 - **Sincronización entre PC y la web** — con la sesión iniciada, Nemo se sincroniza con el servidor 2 segundos después de guardar, cada 10 minutos o al pulsar **Sincronizar**. Si la misma nota se editó en dos sitios, no se descarta ninguna edición: se conservan ambas, una como **copia en conflicto**.
 - **Inicio de sesión seguro con el navegador** — nunca escribes tu contraseña en Nemo. Inicias sesión con tu cuenta de Kilho.net en el navegador que ya usas (OAuth 2.0 + PKCE).
 - **Emoji** — añade emoji en títulos y cuerpos.
-- **22 idiomas** — sigue el formato regional en Windows y tu idioma preferido en macOS, o elige uno tú mismo en Configuración.
+- **22 idiomas** — sigue el formato regional en Windows, tu idioma preferido en macOS y el idioma del sistema en Linux, o elige uno tú mismo en Configuración.
 
 ## Descarga / Instalación
 
@@ -43,10 +43,13 @@ Las notas se **guardan primero en este PC**, así que puedes usar Nemo sin inici
 | Instalador | [Descargar](https://down.kilho.net/nemo?lang=es) |
 | Portable (ZIP) | [Descargar](https://down.kilho.net/nemo?lang=es&nosetup) |
 | macOS (dmg) | [Descargar](https://down.kilho.net/nemo?lang=es&mac) |
+| Linux (AppImage, x86_64) | [Descargar](https://down.kilho.net/nemo?lang=es&linux) |
 
 Al instalar, el instalador activa **Ejecutar al iniciar**, y **Create a desktop shortcut** en la primera pantalla de instalación (activado por defecto) pone un icono de Nemo en el escritorio. Para la versión portable, descomprime el ZIP y ejecuta `Nemo.exe`. **Ejecutar al iniciar** está disponible en la versión instalada. La versión portable guarda tus notas en la misma carpeta que el programa, así que al mover la carpeta tus notas se mueven con ella.
 
 En macOS, abre el dmg y arrastra Nemo a la carpeta Aplicaciones. Las pantallas y funciones son casi las mismas, y el icono de Nemo está en la barra de menús en lugar de la bandeja. En las instrucciones siguientes, lee la bandeja como la barra de menús, **Ctrl+F** como **⌘F** y el atajo de nueva nota como **⌃⇧N**.
+
+En Linux, da permiso de ejecución al archivo AppImage descargado y ábrelo. No hay nada que instalar, y Nemo se añade al menú de aplicaciones la primera vez que lo ejecutas. Las pantallas y funciones son casi las mismas, y los atajos son los mismos que en Windows. En los escritorios sin bandeja, **✕** minimiza la ventana de lista.
 
 ## Uso
 
@@ -135,7 +138,7 @@ Haz clic en la **✕** de la ventana de lista; pasa a la bandeja y tus notas se 
 Aunque apagues Windows o salgas de Nemo con notas abiertas, reaparecen en el mismo sitio y con el mismo tamaño la próxima vez que inicies Nemo. Si una nota quedara fuera de la pantalla porque cambió la configuración de monitores, se vuelve a colocar dentro de la pantalla.
 
 **Cuando quieres ver tus notas cada vez que se enciende el PC**
-Activa **Ejecutar al iniciar** en Configuración → **General** (con el instalador ya viene activado). En Windows, esta opción es para la versión instalada, y en macOS se activa en el mismo sitio. Al arrancar el ordenador, Nemo se inicia discretamente sin la ventana de lista, y solo aparecen en el escritorio las notas que dejaste abiertas.
+Activa **Ejecutar al iniciar** en Configuración → **General** (con el instalador ya viene activado). En Windows, esta opción es para la versión instalada, y en macOS y Linux se activa en el mismo sitio. Al arrancar el ordenador, Nemo se inicia discretamente sin la ventana de lista, y solo aparecen en el escritorio las notas que dejaste abiertas.
 
 **Cuando quieres las mismas notas en el trabajo y en casa**
 En ambos PC, haz clic en **Iniciar sesión** en Configuración → **Servidor**. Se abre el navegador; inicia sesión con tu cuenta de Kilho.net y, cuando aparezca la página «Sesión iniciada», ciérrala y vuelve a Nemo. A partir de entonces las notas se sincronizan solas 2 segundos después de guardar y cada 10 minutos. Para sincronizar ahora mismo, haz clic en **Sincronizar**.
@@ -172,24 +175,25 @@ Solo se ejecuta una copia de Nemo a la vez. Si lo inicias cuando ya está en mar
 
 ## Configuración
 
-Ábrela con el engranaje de la ventana de lista o con **Configuración** en el menú contextual. Los cambios se aplican al momento; no hay botón Aceptar.
+Ábrela con el engranaje de la ventana de lista o con **Configuración** en el menú contextual. Los cambios se aplican al momento; no hay botón Aceptar. Con **Ctrl+Tab** y **Ctrl+Shift+Tab** pasas de una categoría a otra (**⌃Tab** y **⌃⇧Tab** en macOS).
 
 | Página | Elemento | Valor predeterminado |
 |---|---|---|
-| General | Ejecutar al iniciar | Activado con el instalador, desactivado en macOS |
+| General | Ejecutar al iniciar | Activado con el instalador, desactivado en macOS y Linux |
 | General | Atajo (nueva nota) | Ctrl+Shift+N (⌃⇧N en macOS) |
 | General | Idioma | Sistema |
 | Servidor | Cuenta — Iniciar sesión / Cerrar sesión | Sin sesión iniciada |
 | Servidor | Sincronización — hora de la última sincronización, Sincronizar | Solo se muestra con la sesión iniciada |
 | Acerca de | Versión · Autor · Sitio web · Licencias | — |
 
-Con **Sistema**, el idioma sigue el formato regional en Windows y el primero de tus idiomas preferidos en macOS; elige uno de la lista y cambia en el acto. El árabe se muestra de derecha a izquierda.
+Con **Sistema**, el idioma sigue el formato regional en Windows, el primero de tus idiomas preferidos en macOS y el idioma del sistema en Linux; elige uno de la lista y cambia en el acto. El árabe se muestra de derecha a izquierda.
 
 ## Requisitos
 
 - Windows 7 · 8 · 8.1 · 10 · 11 (32 bits · 64 bits)
 - Windows 7 necesita el Service Pack 1 (SP1) y las últimas actualizaciones de Windows.
 - O macOS 13 o posterior (Intel · Apple Silicon)
+- O Linux de 64 bits (x86_64) — Ubuntu 22.04 · Debian 12 o posterior
 - No necesita ningún runtime adicional.
 - Solo para la sincronización con el servidor se necesitan conexión a internet y una cuenta de Kilho.net.
 

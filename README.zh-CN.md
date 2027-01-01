@@ -1,12 +1,12 @@
 # Nemo
 
-**像便利贴一样贴在 Windows · macOS 桌面上的免费便笺程序。便笺立即保存在本机,登录后即可在多台电脑和网页上使用同一批便笺。**
+**像便利贴一样贴在 Windows · macOS · Linux 桌面上的免费便笺程序。便笺立即保存在本机,登录后即可在多台电脑和网页上使用同一批便笺。**
 
 [English](README.md) · [한국어](README.ko.md) · 简体中文 · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md)
 
 > 本文档为翻译版本。如有出入,以[韩文版](README.ko.md)为准。
 
-![Platform](https://img.shields.io/badge/platform-Windows%207%20%2F%208%20%2F%2010%20%2F%2011%20%7C%20macOS%2013%2B-0078D4)
+![Platform](https://img.shields.io/badge/platform-Windows%207%20%2F%208%20%2F%2010%20%2F%2011%20%7C%20macOS%2013%2B%20%7C%20Linux%20x64-0078D4)
 ![License](https://img.shields.io/badge/license-Freeware-brightgreen)
 [![Download](https://img.shields.io/badge/download-kilho.net-orange)](https://down.kilho.net/nemo?lang=zh)
 
@@ -34,7 +34,7 @@ Nemo 让您把想到的事情写在便笺上,贴在桌面上。每张便笺由�
 - **在多台电脑和网页间同步** — 登录后,在保存 2 秒后、每 10 分钟一次,或点击 **立即同步** 时与服务器同步。如果同一张便笺在两处被修改,两边都不会丢弃,其中一份保留为 **冲突副本**。
 - **通过浏览器安全登录** — 无需在 Nemo 中输入密码,在您常用的浏览器中用 Kilho.net 账户登录(OAuth 2.0 + PKCE)。
 - **表情符号** — 标题和正文中都可以加入表情符号。
-- **22 种语言** — 在 Windows 上跟随区域格式,在 macOS 上跟随首选语言,也可以在设置中自行选择。
+- **22 种语言** — 在 Windows 上跟随区域格式,在 macOS 上跟随首选语言,在 Linux 上跟随系统语言,也可以在设置中自行选择。
 
 ## 下载 / 安装
 
@@ -43,10 +43,13 @@ Nemo 让您把想到的事情写在便笺上,贴在桌面上。每张便笺由�
 | 安装程序 | [下载](https://down.kilho.net/nemo?lang=zh) |
 | 免安装版 (ZIP) | [下载](https://down.kilho.net/nemo?lang=zh&nosetup) |
 | macOS (dmg) | [下载](https://down.kilho.net/nemo?lang=zh&mac) |
+| Linux (AppImage, x86_64) | [下载](https://down.kilho.net/nemo?lang=zh&linux) |
 
 安装版安装时会开启 **开机时运行**,安装第一个界面上的 **Create a desktop shortcut**(默认勾选)会在桌面上创建 Nemo 图标。免安装版解压 ZIP 后运行 `Nemo.exe` 即可。**开机时运行** 可在安装版中使用。免安装版把便笺保存在程序所在的文件夹中,整个文件夹移到哪里,便笺就跟到哪里。
 
 macOS 版打开 dmg,把 Nemo 拖到"应用程序"文件夹即可。界面和功能大致相同,Nemo 图标位于菜单栏而不是托盘。阅读下面的用法时,请把托盘看作菜单栏,**Ctrl+F** 看作 **⌘F**,新建便笺快捷键看作 **⌃⇧N**。
+
+Linux 版请为下载的 AppImage 文件添加执行权限后打开。无需安装,首次运行时 Nemo 会添加到应用菜单。界面和功能大致相同,快捷键也与 Windows 相同。在没有托盘的桌面环境中,点击列表窗口的 **✕** 会将其最小化。
 
 ## 使用方法
 
@@ -135,7 +138,7 @@ macOS 版打开 dmg,把 Nemo 拖到"应用程序"文件夹即可。界面和功�
 即使在便笺打开的状态下关闭 Windows 或退出 Nemo,下次启动时打开过的便笺也会以相同的位置和大小重新出现。如果因为显示器配置改变而跑到屏幕外,会被移回屏幕内显示。
 
 **想每次开机都看到便笺时**
-在设置 **常规** 中开启 **开机时运行**(安装版默认已开启)。在 Windows 上此选项用于安装版,在 macOS 上也在同一位置开启。电脑启动后,Nemo 会不显示列表窗口、安静地启动,只有之前打开的便笺出现在桌面上。
+在设置 **常规** 中开启 **开机时运行**(安装版默认已开启)。在 Windows 上此选项用于安装版,在 macOS 和 Linux 上也在同一位置开启。电脑启动后,Nemo 会不显示列表窗口、安静地启动,只有之前打开的便笺出现在桌面上。
 
 **想在公司和家里的电脑上使用同一批便笺时**
 在两台电脑上都到设置 **服务器** 点击 **登录**。浏览器打开后用 Kilho.net 账户登录,出现"已登录"页面后关闭该窗口,回到 Nemo 即可。之后便笺会在保存 2 秒后以及每 10 分钟自动同步。想马上同步时,点击 **立即同步**。
@@ -172,24 +175,25 @@ Nemo 同一时间只运行一个。如果在已经运行时再次启动,隐藏�
 
 ## 设置
 
-从列表窗口的齿轮或右键菜单的 **设置** 打开。更改立即生效,没有确定按钮。
+从列表窗口的齿轮或右键菜单的 **设置** 打开。更改立即生效,没有确定按钮。按 **Ctrl+Tab** 和 **Ctrl+Shift+Tab** 可切换分类(macOS 为 **⌃Tab**、**⌃⇧Tab**)。
 
 | 分类 | 项目 | 默认值 |
 |---|---|---|
-| 常规 | 开机时运行 | 安装版开启,macOS 关闭 |
+| 常规 | 开机时运行 | 安装版开启,macOS · Linux 关闭 |
 | 常规 | 快捷键（新建便笺） | Ctrl+Shift+N(macOS 为 ⌃⇧N) |
 | 常规 | 语言 | 系统 |
 | 服务器 | 账户 — 登录 / 退出登录 | 未登录 |
 | 服务器 | 同步 — 上次同步时间、立即同步 | 仅在登录时显示 |
 | 关于 | 版本 · 作者 · 主页 · 许可证 | — |
 
-语言为 **系统** 时,在 Windows 上跟随区域格式,在 macOS 上跟随首选语言中的第一种语言;从列表中选择后会当场切换。阿拉伯语从右向左显示。
+语言为 **系统** 时,在 Windows 上跟随区域格式,在 macOS 上跟随首选语言中的第一种语言,在 Linux 上跟随系统语言;从列表中选择后会当场切换。阿拉伯语从右向左显示。
 
 ## 系统要求
 
 - Windows 7 · 8 · 8.1 · 10 · 11(32 位 · 64 位)
 - Windows 7 需要安装 Service Pack 1 (SP1) 和最新的 Windows 更新。
 - 或 macOS 13 及以上 (Intel · Apple Silicon)
+- 或 64 位 Linux (x86_64) — Ubuntu 22.04 · Debian 12 及以上
 - 无需额外的运行库。
 - 仅在使用服务器同步时需要网络连接和 Kilho.net 账户。
 

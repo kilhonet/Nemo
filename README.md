@@ -1,12 +1,12 @@
 # Nemo
 
-**Free sticky notes for your Windows or macOS desktop. Notes are saved on this PC right away, and once you sign in you can use the same notes on several PCs and on the web.**
+**Free sticky notes for your Windows, macOS or Linux desktop. Notes are saved on this PC right away, and once you sign in you can use the same notes on several PCs and on the web.**
 
 English · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md)
 
 > This document is a translation. If anything differs, the [Korean version](README.ko.md) is authoritative.
 
-![Platform](https://img.shields.io/badge/platform-Windows%207%20%2F%208%20%2F%2010%20%2F%2011%20%7C%20macOS%2013%2B-0078D4)
+![Platform](https://img.shields.io/badge/platform-Windows%207%20%2F%208%20%2F%2010%20%2F%2011%20%7C%20macOS%2013%2B%20%7C%20Linux%20x64-0078D4)
 ![License](https://img.shields.io/badge/license-Freeware-brightgreen)
 [![Download](https://img.shields.io/badge/download-kilho.net-orange)](https://down.kilho.net/nemo?lang=en)
 
@@ -34,7 +34,7 @@ Notes are **saved on this PC first**, so you can use Nemo without signing in and
 - **Sync across PCs and the web** — once signed in, Nemo syncs with the server 2 seconds after saving, every 10 minutes, or when you click **Sync now**. If the same note was edited in two places, neither edit is thrown away: both are kept, one as a **conflict copy**.
 - **Secure sign-in through your browser** — you never type your password into Nemo. You sign in with your Kilho.net account in the browser you already use (OAuth 2.0 + PKCE).
 - **Emoji** — put emoji in titles and bodies.
-- **22 languages** — follows the regional format on Windows and your preferred language on macOS, or pick one yourself in Settings.
+- **22 languages** — follows the regional format on Windows, your preferred language on macOS and the system language on Linux, or pick one yourself in Settings.
 
 ## Download / Installation
 
@@ -43,10 +43,13 @@ Notes are **saved on this PC first**, so you can use Nemo without signing in and
 | Installer | [Download](https://down.kilho.net/nemo?lang=en) |
 | Portable (ZIP) | [Download](https://down.kilho.net/nemo?lang=en&nosetup) |
 | macOS (dmg) | [Download](https://down.kilho.net/nemo?lang=en&mac) |
+| Linux (AppImage, x86_64) | [Download](https://down.kilho.net/nemo?lang=en&linux) |
 
 Installing the installer version turns on **Run at startup**, and **Create a desktop shortcut** on the first setup screen (on by default) puts a Nemo icon on your desktop. For the portable version, unzip it and run `Nemo.exe`. **Run at startup** is available in the installed version. The portable version keeps your notes in the same folder as the program, so moving the folder moves your notes with it.
 
 On macOS, open the dmg and drag Nemo to the Applications folder. The screens and features are mostly the same, and the Nemo icon sits in the menu bar instead of the tray. In the instructions below, read the tray as the menu bar, **Ctrl+F** as **⌘F**, and the new note shortcut as **⌃⇧N**.
+
+On Linux, make the downloaded AppImage executable and open it. There is nothing to install, and Nemo is added to your app menu the first time you run it. The screens and features are mostly the same, and the shortcuts are the same as on Windows. On desktops without a tray, **✕** on the list window minimizes it.
 
 ## Usage
 
@@ -135,7 +138,7 @@ Click **✕** on the list window; it goes to the tray and your notes stay on the
 Even if you shut down Windows or quit Nemo with notes still open, they reappear in the same place and size the next time you start Nemo. If a note would land off screen because your monitor setup changed, it is moved back onto the screen.
 
 **When you want your notes every time the PC starts**
-Turn on **Run at startup** in Settings → **General** (it is already on with the installer). On Windows this option is for the installed version, and on macOS you turn it on in the same place. When the computer starts, Nemo starts quietly without the list window, and only the notes you left open appear on the desktop.
+Turn on **Run at startup** in Settings → **General** (it is already on with the installer). On Windows this option is for the installed version, and on macOS and Linux you turn it on in the same place. When the computer starts, Nemo starts quietly without the list window, and only the notes you left open appear on the desktop.
 
 **When you want the same notes at work and at home**
 On both PCs, click **Sign in** in Settings → **Server**. Your browser opens; sign in with your Kilho.net account, and when the "Signed in" page appears, close it and return to Nemo. From then on, notes sync by themselves 2 seconds after saving and every 10 minutes. To sync right now, click **Sync now**.
@@ -172,24 +175,25 @@ Only one copy of Nemo runs at a time. If you start it while it's already running
 
 ## Configuration
 
-Open it from the gear in the list window or **Settings** in the right-click menu. Changes apply immediately; there is no OK button.
+Open it from the gear in the list window or **Settings** in the right-click menu. Changes apply immediately; there is no OK button. Press **Ctrl+Tab** and **Ctrl+Shift+Tab** to move between the categories (**⌃Tab** and **⌃⇧Tab** on macOS).
 
 | Page | Item | Default |
 |---|---|---|
-| General | Run at startup | On for the installer, off on macOS |
+| General | Run at startup | On for the installer, off on macOS and Linux |
 | General | Shortcut (new note) | Ctrl+Shift+N (⌃⇧N on macOS) |
 | General | Language | System |
 | Server | Account — Sign in / Sign out | Not signed in |
 | Server | Sync — last sync time, Sync now | Shown only while signed in |
 | About | Version · Author · Website · Licenses | — |
 
-With **System**, the language follows the regional format on Windows and the first of your preferred languages on macOS; pick one from the list and it switches on the spot. Arabic is displayed right to left.
+With **System**, the language follows the regional format on Windows, the first of your preferred languages on macOS, and the system language on Linux; pick one from the list and it switches on the spot. Arabic is displayed right to left.
 
 ## Requirements
 
 - Windows 7 · 8 · 8.1 · 10 · 11 (32-bit · 64-bit)
 - Windows 7 needs Service Pack 1 (SP1) and the latest Windows updates.
 - Or macOS 13 or later (Intel · Apple Silicon)
+- Or 64-bit Linux (x86_64) — Ubuntu 22.04 · Debian 12 or later
 - No extra runtime needed.
 - An internet connection and a Kilho.net account are needed only for server sync.
 
